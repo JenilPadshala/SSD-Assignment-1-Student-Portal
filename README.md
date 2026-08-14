@@ -1,0 +1,2 @@
+# Student Portal CLI
+A modular, command-line based student portal application written in C++. This project serves as a practical environment for executing advanced Git version control workflows, including branching, merging, and conflict resolution.
