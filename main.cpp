@@ -8,7 +8,7 @@ struct Student {
 };
 
 void printWelcomeMessage() {
-    std::cout << "Welcome to the Student Portal!" << std::endl;
+    std::cout << "Welcome to the V1 Student Portal!" << std::endl;
 }
 
 void greetUser() {
