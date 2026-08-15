@@ -47,6 +47,18 @@ void showDashboard() {
     std::cout << "==========================\n\n";
 }
 
+void markAttendance(int& days) {
+    char confirm;
+    std::cout << "\nMark attendance for today? (y/n): ";
+    std::cin >> confirm;
+    if (confirm == 'y' || confirm == 'Y') {
+        days++;
+        std::cout << "Attendance marked! Total days: " << days << "\n\n";
+    } else {
+        std::cout << "Attendance not marked.\n\n";
+    }
+}
+
 int main() {
     printWelcomeMessage();
     greetUser();
@@ -55,6 +67,8 @@ int main() {
     int choice;
 
     Student activeStudent = {"Rahul Pandey", "AI2026001", "AI Systems"};
+
+    int daysAttended = 0;
 
     while (running) {
         std::cout << "=== Student Portal Menu ===\n";
@@ -75,6 +89,9 @@ int main() {
                 break;
             case 3:
                 showDashboard();
+                break;
+            case 4:
+                markAttendance(daysAttended);
                 break;
             case 5:
                 std::cout << "Exiting portal. Goodbye!\n";
