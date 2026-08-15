@@ -47,6 +47,12 @@ void showDashboard() {
     std::cout << "==========================\n\n";
 }
 
+void markAttendance(int& days) {
+    char confirm;
+    std::cout << "\nMark attendance for today? (y/n): ";
+    std::cin >> confirm;
+}
+
 int main() {
     printWelcomeMessage();
     greetUser();
