@@ -51,6 +51,12 @@ void markAttendance(int& days) {
     char confirm;
     std::cout << "\nMark attendance for today? (y/n): ";
     std::cin >> confirm;
+    if (confirm == 'y' || confirm == 'Y') {
+        days++;
+        std::cout << "Attendance marked! Total days: " << days << "\n\n";
+    } else {
+        std::cout << "Attendance not marked.\n\n";
+    }
 }
 
 int main() {
