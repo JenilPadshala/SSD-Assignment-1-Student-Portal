@@ -90,6 +90,9 @@ int main() {
             case 3:
                 showDashboard();
                 break;
+            case 4:
+                markAttendance(daysAttended);
+                break;
             case 5:
                 std::cout << "Exiting portal. Goodbye!\n";
                 running = false;
