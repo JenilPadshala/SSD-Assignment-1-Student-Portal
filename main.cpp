@@ -37,6 +37,10 @@ void viewProfile(const Student& student){
     std::cout << "Major: " << student.major << "\n\n";
 }
 
+void showDashboard() {
+    std::cout << "\n--- Academic Dashboard ---\n";
+}
+
 int main() {
     printWelcomeMessage();
     greetUser();
