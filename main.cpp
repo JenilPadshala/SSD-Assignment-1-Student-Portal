@@ -9,6 +9,21 @@ void greetUser() {
     std::cout << "Hello, Developer!" << std::endl;
 }
 
+void login() {
+    std::string studentID, password;
+    std::cout << "\n--- Student Login ---\n";
+    std::cout << "Enter Student ID: ";
+    std::cin >> studentID;
+    std::cout << "Enter Password: ";
+    std::cin >> password;
+
+    if (studentID == "admin" && password == "password123") {
+        std::cout << "Login successful! Welcome back.\n\n";
+    } else {
+        std::cout << "Invalid credentials. Please try again.\n\n";
+    }
+}
+
 int main() {
     printWelcomeMessage();
     greetUser();
@@ -26,11 +41,17 @@ int main() {
         std::cout << "Enter choice: ";
         std::cin >> choice;
 
-        if (choice == 5) {
-            std::cout << "Exiting portal. Goodbye!\n";
-            running = false;
-        } else {
-            std::cout << "Feature under construction in another branch!\n\n";
+        switch (choice) {
+            case 1:
+                login();
+                break;
+            case 5:
+                std::cout << "Exiting portal. Goodbye!\n";
+                running = false;
+                break;
+            default:
+                std::cout << "Invalid choice. Please try again.\n\n";
+                break;
         }
     }
     
