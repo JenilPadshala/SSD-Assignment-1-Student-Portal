@@ -16,6 +16,12 @@ void login() {
     std::cin >> studentID;
     std::cout << "Enter Password: ";
     std::cin >> password;
+
+    if (studentID == "admin" && password == "password123") {
+        std::cout << "Login successful! Welcome back.\n\n";
+    } else {
+        std::cout << "Invalid credentials. Please try again.\n\n";
+    }
 }
 
 int main() {
