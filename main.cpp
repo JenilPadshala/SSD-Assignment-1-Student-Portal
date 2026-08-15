@@ -1,6 +1,12 @@
 #include <iostream>
 #include <string>
 
+struct Student {
+    std::string name;
+    std::string studentID;
+    std::string major;
+};
+
 void printWelcomeMessage() {
     std::cout << "Welcome to the Student Portal!" << std::endl;
 }
