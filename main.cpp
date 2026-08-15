@@ -37,6 +37,8 @@ int main() {
     bool running = true;
     int choice;
 
+    Student activeStudent = {"Rahul Pandey", "AI2026001", "AI Systems"};
+
     while (running) {
         std::cout << "=== Student Portal Menu ===\n";
         std::cout << "1. Login\n";
