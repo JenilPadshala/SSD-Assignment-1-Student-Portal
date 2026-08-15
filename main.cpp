@@ -9,6 +9,10 @@ void greetUser() {
     std::cout << "Hello, Developer!" << std::endl;
 }
 
+void login() {
+    std::cout << "\n--- Student Login ---\n";
+}
+
 int main() {
     printWelcomeMessage();
     greetUser();
