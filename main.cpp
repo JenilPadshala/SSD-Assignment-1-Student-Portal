@@ -41,11 +41,17 @@ int main() {
         std::cout << "Enter choice: ";
         std::cin >> choice;
 
-        if (choice == 5) {
-            std::cout << "Exiting portal. Goodbye!\n";
-            running = false;
-        } else {
-            std::cout << "Feature under construction in another branch!\n\n";
+        switch (choice) {
+            case 1:
+                login();
+                break;
+            case 5:
+                std::cout << "Exiting portal. Goodbye!\n";
+                running = false;
+                break;
+            default:
+                std::cout << "Invalid choice. Please try again.\n\n";
+                break;
         }
     }
     
