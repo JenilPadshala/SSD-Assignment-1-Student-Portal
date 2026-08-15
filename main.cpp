@@ -59,6 +59,10 @@ void markAttendance(int& days) {
     }
 }
 
+void gradingSystem() {
+    std::cout << "Grading system active.\n";
+}
+
 int main() {
     printWelcomeMessage();
     greetUser();
