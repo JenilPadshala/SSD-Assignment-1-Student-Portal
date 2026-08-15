@@ -1,6 +1,12 @@
 #include <iostream>
 #include <string>
 
+struct Student {
+    std::string name;
+    std::string studentID;
+    std::string major;
+};
+
 void printWelcomeMessage() {
     std::cout << "Welcome to the Student Portal!" << std::endl;
 }
@@ -24,12 +30,21 @@ void login() {
     }
 }
 
+void viewProfile(const Student& student){
+    std::cout << "\n--- Student Profile ---\n";
+    std::cout << "Name: " << student.name << "\n";
+    std::cout << "ID: " << student.studentID << "\n";
+    std::cout << "Major: " << student.major << "\n\n";
+}
+
 int main() {
     printWelcomeMessage();
     greetUser();
     
     bool running = true;
     int choice;
+
+    Student activeStudent = {"Rahul Pandey", "AI2026001", "AI Systems"};
 
     while (running) {
         std::cout << "=== Student Portal Menu ===\n";
@@ -44,6 +59,9 @@ int main() {
         switch (choice) {
             case 1:
                 login();
+                break;
+            case 2:
+                viewProfile(activeStudent);
                 break;
             case 5:
                 std::cout << "Exiting portal. Goodbye!\n";
