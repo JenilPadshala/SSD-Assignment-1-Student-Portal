@@ -95,6 +95,9 @@ int main() {
                 markAttendance(daysAttended);
                 break;
             case 5:
+                std::cout << "Admin panel under construction. Coming soon!\n\n";
+                break;
+            case 6:
                 std::cout << "Exiting portal. Goodbye!\n";
                 running = false;
                 break;
