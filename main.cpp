@@ -10,7 +10,12 @@ void greetUser() {
 }
 
 void login() {
+    std::string studentID, password;
     std::cout << "\n--- Student Login ---\n";
+    std::cout << "Enter Student ID: ";
+    std::cin >> studentID;
+    std::cout << "Enter Password: ";
+    std::cin >> password;
 }
 
 int main() {
