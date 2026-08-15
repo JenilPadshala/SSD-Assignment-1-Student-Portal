@@ -73,6 +73,9 @@ int main() {
             case 2:
                 viewProfile(activeStudent);
                 break;
+            case 3:
+                showDashboard();
+                break;
             case 5:
                 std::cout << "Exiting portal. Goodbye!\n";
                 running = false;
