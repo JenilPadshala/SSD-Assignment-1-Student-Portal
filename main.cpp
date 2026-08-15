@@ -76,7 +76,8 @@ int main() {
         std::cout << "2. View Profile\n";
         std::cout << "3. Dashboard (Courses)\n";
         std::cout << "4. Mark Attendance\n";
-        std::cout << "5. Exit\n";
+        std::cout << "5. Admin Panel (WIP)\n";
+        std::cout << "6. Exit\n";
         std::cout << "Enter choice: ";
         std::cin >> choice;
 
