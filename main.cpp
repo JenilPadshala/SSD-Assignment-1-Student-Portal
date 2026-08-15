@@ -2,28 +2,37 @@
 #include <string>
 
 void printWelcomeMessage() {
-    std::cout << "      Welcome to Git !       " << std::endl;
+    std::cout << "Welcome to the Student Portal!" << std::endl;
 }
-
 
 void greetUser() {
     std::cout << "Hello, Developer!" << std::endl;
 }
 
-int addNumbers(int a, int b) {
-    return a + b;
-}
-
 int main() {
     printWelcomeMessage();
     greetUser();
+    
+    bool running = true;
+    int choice;
 
-    int num1 = 5;
-    int num2 = 10;
-    int result = addNumbers(num1, num2);
+    while (running) {
+        std::cout << "=== Student Portal Menu ===\n";
+        std::cout << "1. Login\n";
+        std::cout << "2. View Profile\n";
+        std::cout << "3. Dashboard (Courses)\n";
+        std::cout << "4. Mark Attendance\n";
+        std::cout << "5. Exit\n";
+        std::cout << "Enter choice: ";
+        std::cin >> choice;
 
-    std::cout << "The sum of " << num1 << " and " << num2 << " is: " << result << std::endl;
-    std::cout << "Program finished successfully." << std::endl;
-
+        if (choice == 5) {
+            std::cout << "Exiting portal. Goodbye!\n";
+            running = false;
+        } else {
+            std::cout << "Feature under construction in another branch!\n\n";
+        }
+    }
+    
     return 0;
 }
