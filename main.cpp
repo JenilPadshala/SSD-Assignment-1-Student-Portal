@@ -56,6 +56,8 @@ int main() {
 
     Student activeStudent = {"Rahul Pandey", "AI2026001", "AI Systems"};
 
+    int daysAttended = 0;
+
     while (running) {
         std::cout << "=== Student Portal Menu ===\n";
         std::cout << "1. Login\n";
