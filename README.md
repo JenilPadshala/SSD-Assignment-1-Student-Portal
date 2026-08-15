@@ -12,3 +12,7 @@ To compile and run this application, you will need:
 * A C++ compiler (e.g., GCC, Clang, or MSVC)
 * Git installed on your local machine
 * A standard terminal or command prompt
+
+## Compilation Instructions
+Navigate to the root directory of the project in your terminal and compile the source code using the following command:
+`g++ main.cpp -o student_portal`
