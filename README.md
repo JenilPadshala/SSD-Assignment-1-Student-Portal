@@ -16,3 +16,12 @@ To compile and run this application, you will need:
 ## Compilation Instructions
 Navigate to the root directory of the project in your terminal and compile the source code using the following command:
 `g++ main.cpp -o student_portal`
+
+## Execution
+Once compiled, you can run the application directly from the terminal:
+
+**On Linux/macOS:**
+`./student_portal`
+
+**On Windows:**
+`student_portal.exe`
