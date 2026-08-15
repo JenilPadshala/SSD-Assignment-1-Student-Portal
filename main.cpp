@@ -60,6 +60,9 @@ int main() {
             case 1:
                 login();
                 break;
+            case 2:
+                viewProfile(activeStudent);
+                break;
             case 5:
                 std::cout << "Exiting portal. Goodbye!\n";
                 running = false;
