@@ -37,6 +37,16 @@ void viewProfile(const Student& student){
     std::cout << "Major: " << student.major << "\n\n";
 }
 
+void showDashboard() {
+    std::cout << "\n==========================\n";
+    std::cout << "--- Academic Dashboard ---\n";
+    std::cout << "Current Enrollments:\n";
+    std::cout << "1. Data Structures\n";
+    std::cout << "2. Database Systems\n";
+    std::cout << "3. Operating Systems\n";
+    std::cout << "==========================\n\n";
+}
+
 int main() {
     printWelcomeMessage();
     greetUser();
@@ -62,6 +72,9 @@ int main() {
                 break;
             case 2:
                 viewProfile(activeStudent);
+                break;
+            case 3:
+                showDashboard();
                 break;
             case 5:
                 std::cout << "Exiting portal. Goodbye!\n";
