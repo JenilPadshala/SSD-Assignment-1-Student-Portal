@@ -30,6 +30,13 @@ void login() {
     }
 }
 
+void viewProfile(const Student& student){
+    std::cout << "\n--- Student Profile ---\n";
+    std::cout << "Name: " << student.name << "\n";
+    std::cout << "ID: " << student.studentID << "\n";
+    std::cout << "Major: " << student.major << "\n\n";
+}
+
 int main() {
     printWelcomeMessage();
     greetUser();
