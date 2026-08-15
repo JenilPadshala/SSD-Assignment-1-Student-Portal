@@ -38,11 +38,13 @@ void viewProfile(const Student& student){
 }
 
 void showDashboard() {
-    std::cout << "\n--- Academic Dashboard ---\n";
+    std::cout << "\n==========================\n";
+    std::cout << "--- Academic Dashboard ---\n";
     std::cout << "Current Enrollments:\n";
     std::cout << "1. Data Structures\n";
     std::cout << "2. Database Systems\n";
-    std::cout << "3. Operating Systems\n\n";
+    std::cout << "3. Operating Systems\n";
+    std::cout << "==========================\n\n";
 }
 
 int main() {
