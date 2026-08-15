@@ -25,3 +25,6 @@ Once compiled, you can run the application directly from the terminal:
 
 **On Windows:**
 `student_portal.exe`
+
+## Version Control
+This repository is strictly maintained following professional Git practices. All feature developments are isolated in separate branches and merged into the main branch maintaining a clean, linear history where possible.
